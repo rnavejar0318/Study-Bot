@@ -1,45 +1,13 @@
-name: Study reminders v2
+name: Study reminders
 
 on:
-  workflow_dispatch:        # "Run workflow" button = send a test message now
-  schedule:                 # times are UTC; comments show Phoenix time
-    - cron: '45 13 * * *'   # 6:45a Phoenix
-    - cron: '55 13 * * *'   # 6:55a Phoenix
-    - cron: '15 14 * * *'   # 7:15a Phoenix
-    - cron: '25 14 * * *'   # 7:25a Phoenix
-    - cron: '45 14 * * *'   # 7:45a Phoenix
-    - cron: '55 14 * * *'   # 7:55a Phoenix
-    - cron: '25 15 * * *'   # 8:25a Phoenix
-    - cron: '45 15 * * *'   # 8:45a Phoenix
-    - cron: '55 15 * * *'   # 8:55a Phoenix
-    - cron: '10 16 * * *'   # 9:10a Phoenix
-    - cron: '45 16 * * *'   # 9:45a Phoenix
-    - cron: '55 16 * * *'   # 9:55a Phoenix
-    - cron: '10 17 * * *'   # 10:10a Phoenix
-    - cron: '15 17 * * *'   # 10:15a Phoenix
-    - cron: '25 17 * * *'   # 10:25a Phoenix
-    - cron: '55 17 * * *'   # 10:55a Phoenix
-    - cron: '25 18 * * *'   # 11:25a Phoenix
-    - cron: '10 19 * * *'   # 12:10p Phoenix
-    - cron: '55 19 * * *'   # 12:55p Phoenix
-    - cron: '10 20 * * *'   # 1:10p Phoenix
-    - cron: '25 20 * * *'   # 1:25p Phoenix
-    - cron: '40 20 * * *'   # 1:40p Phoenix
-    - cron: '45 20 * * *'   # 1:45p Phoenix
-    - cron: '55 20 * * *'   # 1:55p Phoenix
-    - cron: '25 21 * * *'   # 2:25p Phoenix
-    - cron: '55 21 * * *'   # 2:55p Phoenix
-    - cron: '0 22 * * *'   # 3p Phoenix
-    - cron: '10 22 * * *'   # 3:10p Phoenix
-    - cron: '25 22 * * *'   # 3:25p Phoenix
-    - cron: '40 22 * * *'   # 3:40p Phoenix
-    - cron: '10 23 * * *'   # 4:10p Phoenix
-    - cron: '40 23 * * *'   # 4:40p Phoenix
-    - cron: '25 0 * * *'   # 5:25p Phoenix
-    - cron: '0 1 * * *'   # 6p Phoenix
-    - cron: '55 1 * * *'   # 6:55p Phoenix
-    - cron: '40 2 * * *'   # 7:40p Phoenix
-    - cron: '55 2 * * *'   # 7:55p Phoenix
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "test = send today's briefing now. tick = normal timed check (used by cron-job.org)"
+        type: choice
+        options: [test, tick]
+        default: test
 
 jobs:
   remind:
@@ -51,8 +19,8 @@ jobs:
         env:
           DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
         run: |
-          if [ "${{ github.event_name }}" = "schedule" ]; then
-            python3 remind.py --slot "${{ github.event.schedule }}"
+          if [ "${{ inputs.mode }}" = "tick" ]; then
+            python3 remind.py --tick
           else
             python3 remind.py --test
           fi
