@@ -1,0 +1,2625 @@
+{
+ "schedules": {
+  "A": {
+   "Mon": [
+    [
+     7,
+     8,
+     "LIFE",
+     "Wake 7:00 · eat · get ready"
+    ],
+    [
+     8,
+     10,
+     "PHY",
+     "PHY 121"
+    ],
+    [
+     10,
+     10.25,
+     "LIFE",
+     "Break"
+    ],
+    [
+     10.25,
+     12.25,
+     "MATH",
+     "MATH 225"
+    ],
+    [
+     12.25,
+     13.25,
+     "LIFE",
+     "Lunch + walk"
+    ],
+    [
+     13.25,
+     15.25,
+     "E216",
+     "ECE 216 AA"
+    ],
+    [
+     15.25,
+     15.5,
+     "LIFE",
+     "Break"
+    ],
+    [
+     15.5,
+     17,
+     "E105",
+     "ECE 105"
+    ],
+    [
+     17,
+     19,
+     "FREE",
+     "Gym · dinner · free"
+    ],
+    [
+     19,
+     20,
+     "COM",
+     "COM 259"
+    ],
+    [
+     20,
+     22.5,
+     "FREE",
+     "Free"
+    ],
+    [
+     22.5,
+     23,
+     "SLEEP",
+     "Lights out 10:30"
+    ]
+   ],
+   "Tue": [
+    [
+     7,
+     8,
+     "LIFE",
+     "Wake 7:00 · eat · get ready"
+    ],
+    [
+     8,
+     10,
+     "MATH",
+     "MATH 225"
+    ],
+    [
+     10,
+     10.25,
+     "LIFE",
+     "Break"
+    ],
+    [
+     10.25,
+     12.25,
+     "PHY",
+     "PHY 121"
+    ],
+    [
+     12.25,
+     13.25,
+     "LIFE",
+     "Lunch + walk"
+    ],
+    [
+     13.25,
+     15.25,
+     "E105",
+     "ECE 105"
+    ],
+    [
+     15.25,
+     15.5,
+     "LIFE",
+     "Break"
+    ],
+    [
+     15.5,
+     17,
+     "E216",
+     "ECE 216 AA"
+    ],
+    [
+     17,
+     19,
+     "FREE",
+     "Gym · dinner · free"
+    ],
+    [
+     19,
+     20,
+     "SOS",
+     "SOS 111"
+    ],
+    [
+     20,
+     22.5,
+     "FREE",
+     "Free"
+    ],
+    [
+     22.5,
+     23,
+     "SLEEP",
+     "Lights out 10:30"
+    ]
+   ],
+   "Wed": [
+    [
+     7,
+     8,
+     "LIFE",
+     "Wake 7:00 · eat · get ready"
+    ],
+    [
+     8,
+     10,
+     "PHY",
+     "PHY 121"
+    ],
+    [
+     10,
+     10.25,
+     "LIFE",
+     "Break"
+    ],
+    [
+     10.25,
+     12.25,
+     "E216",
+     "ECE 216 AA"
+    ],
+    [
+     12.25,
+     13.25,
+     "LIFE",
+     "Lunch + walk"
+    ],
+    [
+     13.25,
+     15.25,
+     "MATH",
+     "MATH 225"
+    ],
+    [
+     15.25,
+     15.5,
+     "LIFE",
+     "Break"
+    ],
+    [
+     15.5,
+     17,
+     "E105",
+     "ECE 105"
+    ],
+    [
+     17,
+     19,
+     "FREE",
+     "Gym · dinner · free"
+    ],
+    [
+     19,
+     20,
+     "COM",
+     "COM 259"
+    ],
+    [
+     20,
+     22.5,
+     "FREE",
+     "Free"
+    ],
+    [
+     22.5,
+     23,
+     "SLEEP",
+     "Lights out 10:30"
+    ]
+   ],
+   "Thu": [
+    [
+     7,
+     8,
+     "LIFE",
+     "Wake 7:00 · eat · get ready"
+    ],
+    [
+     8,
+     10,
+     "MATH",
+     "MATH 225"
+    ],
+    [
+     10,
+     10.25,
+     "LIFE",
+     "Break"
+    ],
+    [
+     10.25,
+     12.25,
+     "E105",
+     "ECE 105"
+    ],
+    [
+     12.25,
+     13.25,
+     "LIFE",
+     "Lunch + walk"
+    ],
+    [
+     13.25,
+     15.25,
+     "PHY",
+     "PHY 121"
+    ],
+    [
+     15.25,
+     15.5,
+     "LIFE",
+     "Break"
+    ],
+    [
+     15.5,
+     17,
+     "E216",
+     "ECE 216 AA"
+    ],
+    [
+     17,
+     19,
+     "FREE",
+     "Gym · dinner · free"
+    ],
+    [
+     19,
+     20,
+     "SOS",
+     "SOS 111"
+    ],
+    [
+     20,
+     22.5,
+     "FREE",
+     "Free"
+    ],
+    [
+     22.5,
+     23,
+     "SLEEP",
+     "Lights out 10:30"
+    ]
+   ],
+   "Fri": [
+    [
+     7,
+     8,
+     "LIFE",
+     "Wake 7:00 · eat · get ready"
+    ],
+    [
+     8,
+     10,
+     "PHY",
+     "PHY 121"
+    ],
+    [
+     10,
+     10.25,
+     "LIFE",
+     "Break"
+    ],
+    [
+     10.25,
+     12.25,
+     "MATH",
+     "MATH 225"
+    ],
+    [
+     12.25,
+     13.25,
+     "LIFE",
+     "Lunch + walk"
+    ],
+    [
+     13.25,
+     15.25,
+     "E216",
+     "ECE 216 AA"
+    ],
+    [
+     15.25,
+     15.5,
+     "LIFE",
+     "Break"
+    ],
+    [
+     15.5,
+     17,
+     "E105",
+     "ECE 105"
+    ],
+    [
+     17,
+     19,
+     "FREE",
+     "Gym · dinner · free"
+    ],
+    [
+     19,
+     20,
+     "CATCH",
+     "Catch-up"
+    ],
+    [
+     20,
+     22.5,
+     "FREE",
+     "Free"
+    ],
+    [
+     22.5,
+     23,
+     "SLEEP",
+     "Lights out 10:30"
+    ]
+   ],
+   "Sat": [
+    [
+     7,
+     8,
+     "LIFE",
+     "Wake · eat"
+    ],
+    [
+     8,
+     10,
+     "PHY",
+     "PHY 121 · worksheet set"
+    ],
+    [
+     10,
+     10.25,
+     "LIFE",
+     "Break"
+    ],
+    [
+     10.25,
+     12.25,
+     "MATH",
+     "MATH 225"
+    ],
+    [
+     12.25,
+     13.25,
+     "LIFE",
+     "Lunch"
+    ],
+    [
+     13.25,
+     15.25,
+     "CATCH",
+     "Catch-up: weakest class"
+    ],
+    [
+     15.25,
+     22.5,
+     "FREE",
+     "Free afternoon + night"
+    ],
+    [
+     22.5,
+     23,
+     "SLEEP",
+     "Lights out"
+    ]
+   ],
+   "Sun": [
+    [
+     7,
+     9,
+     "SLEEP",
+     "Sleep in"
+    ],
+    [
+     9,
+     10,
+     "REV",
+     "Weekly review + plan"
+    ],
+    [
+     10,
+     12,
+     "PHY",
+     "PHY timed practice exam"
+    ],
+    [
+     12,
+     13,
+     "LIFE",
+     "Lunch"
+    ],
+    [
+     13,
+     13.75,
+     "COM",
+     "COM 259"
+    ],
+    [
+     13.75,
+     14.5,
+     "SOS",
+     "SOS 111"
+    ],
+    [
+     14.5,
+     22.5,
+     "FREE",
+     "Free — recharge"
+    ],
+    [
+     22.5,
+     23,
+     "SLEEP",
+     "Lights out"
+    ]
+   ]
+  },
+  "B": {
+   "Mon": [
+    [
+     4,
+     4.75,
+     "SLEEP",
+     "Sleep"
+    ],
+    [
+     4.75,
+     6,
+     "LIFE",
+     "Wake 4:45 · eat · commute"
+    ],
+    [
+     6,
+     14,
+     "WORK",
+     "WORK 6a–2p  (lunch: COM/SOS flashcards)"
+    ],
+    [
+     14,
+     15,
+     "LIFE",
+     "Commute · eat · reset"
+    ],
+    [
+     15,
+     16.5,
+     "PHY",
+     "PHY 121"
+    ],
+    [
+     16.5,
+     16.75,
+     "LIFE",
+     "Break"
+    ],
+    [
+     16.75,
+     18,
+     "MATH",
+     "MATH 225"
+    ],
+    [
+     18,
+     19,
+     "LIFE",
+     "Dinner"
+    ],
+    [
+     19,
+     20.25,
+     "COM",
+     "COM 259"
+    ],
+    [
+     20.25,
+     21,
+     "LIFE",
+     "Wind down · pack for work"
+    ],
+    [
+     21,
+     22,
+     "SLEEP",
+     "Bed 9:00p"
+    ]
+   ],
+   "Tue": [
+    [
+     4,
+     4.75,
+     "SLEEP",
+     "Sleep"
+    ],
+    [
+     4.75,
+     6,
+     "LIFE",
+     "Wake 4:45 · eat · commute"
+    ],
+    [
+     6,
+     14,
+     "WORK",
+     "WORK 6a–2p  (lunch: COM/SOS flashcards)"
+    ],
+    [
+     14,
+     15,
+     "LIFE",
+     "Commute · eat · reset"
+    ],
+    [
+     15,
+     16.5,
+     "MATH",
+     "MATH 225"
+    ],
+    [
+     16.5,
+     16.75,
+     "LIFE",
+     "Break"
+    ],
+    [
+     16.75,
+     18,
+     "E216",
+     "ECE 216 AA"
+    ],
+    [
+     18,
+     19,
+     "LIFE",
+     "Dinner"
+    ],
+    [
+     19,
+     20.25,
+     "SOS",
+     "SOS 111"
+    ],
+    [
+     20.25,
+     21,
+     "LIFE",
+     "Wind down · pack for work"
+    ],
+    [
+     21,
+     22,
+     "SLEEP",
+     "Bed 9:00p"
+    ]
+   ],
+   "Wed": [
+    [
+     4,
+     4.75,
+     "SLEEP",
+     "Sleep"
+    ],
+    [
+     4.75,
+     6,
+     "LIFE",
+     "Wake 4:45 · eat · commute"
+    ],
+    [
+     6,
+     14,
+     "WORK",
+     "WORK 6a–2p  (lunch: COM/SOS flashcards)"
+    ],
+    [
+     14,
+     15,
+     "LIFE",
+     "Commute · eat · reset"
+    ],
+    [
+     15,
+     16.5,
+     "PHY",
+     "PHY 121"
+    ],
+    [
+     16.5,
+     16.75,
+     "LIFE",
+     "Break"
+    ],
+    [
+     16.75,
+     18,
+     "E105",
+     "ECE 105"
+    ],
+    [
+     18,
+     19,
+     "LIFE",
+     "Dinner"
+    ],
+    [
+     19,
+     20.25,
+     "COM",
+     "COM 259"
+    ],
+    [
+     20.25,
+     21,
+     "LIFE",
+     "Wind down · pack for work"
+    ],
+    [
+     21,
+     22,
+     "SLEEP",
+     "Bed 9:00p"
+    ]
+   ],
+   "Thu": [
+    [
+     4,
+     4.75,
+     "SLEEP",
+     "Sleep"
+    ],
+    [
+     4.75,
+     6,
+     "LIFE",
+     "Wake 4:45 · eat · commute"
+    ],
+    [
+     6,
+     14,
+     "WORK",
+     "WORK 6a–2p  (lunch: COM/SOS flashcards)"
+    ],
+    [
+     14,
+     15,
+     "LIFE",
+     "Commute · eat · reset"
+    ],
+    [
+     15,
+     16.5,
+     "MATH",
+     "MATH 225"
+    ],
+    [
+     16.5,
+     16.75,
+     "LIFE",
+     "Break"
+    ],
+    [
+     16.75,
+     18,
+     "E216",
+     "ECE 216 AA"
+    ],
+    [
+     18,
+     19,
+     "LIFE",
+     "Dinner"
+    ],
+    [
+     19,
+     20.25,
+     "SOS",
+     "SOS 111"
+    ],
+    [
+     20.25,
+     21,
+     "LIFE",
+     "Wind down · pack for work"
+    ],
+    [
+     21,
+     22,
+     "SLEEP",
+     "Bed 9:00p"
+    ]
+   ],
+   "Fri": [
+    [
+     4,
+     4.75,
+     "SLEEP",
+     "Sleep"
+    ],
+    [
+     4.75,
+     6,
+     "LIFE",
+     "Wake 4:45 · eat · commute"
+    ],
+    [
+     6,
+     14,
+     "WORK",
+     "WORK 6a–2p  (lunch: COM/SOS flashcards)"
+    ],
+    [
+     14,
+     15,
+     "LIFE",
+     "Commute · eat · reset"
+    ],
+    [
+     15,
+     16.5,
+     "PHY",
+     "PHY 121"
+    ],
+    [
+     16.5,
+     16.75,
+     "LIFE",
+     "Break"
+    ],
+    [
+     16.75,
+     18,
+     "E105",
+     "ECE 105"
+    ],
+    [
+     18,
+     19,
+     "LIFE",
+     "Dinner"
+    ],
+    [
+     19,
+     20.25,
+     "CATCH",
+     "Catch-up"
+    ],
+    [
+     20.25,
+     21,
+     "LIFE",
+     "Wind down · pack for work"
+    ],
+    [
+     21,
+     22,
+     "SLEEP",
+     "Bed 9:00p"
+    ]
+   ],
+   "Sat": [
+    [
+     4,
+     6.5,
+     "SLEEP",
+     "Sleep"
+    ],
+    [
+     6.5,
+     7,
+     "LIFE",
+     "Wake · eat"
+    ],
+    [
+     7,
+     9,
+     "PHY",
+     "PHY 121 · worksheet set"
+    ],
+    [
+     9,
+     9.25,
+     "LIFE",
+     "Break"
+    ],
+    [
+     9.25,
+     11.25,
+     "MATH",
+     "MATH 225"
+    ],
+    [
+     11.25,
+     12.25,
+     "LIFE",
+     "Lunch"
+    ],
+    [
+     12.25,
+     14.25,
+     "E216",
+     "ECE 216 AA"
+    ],
+    [
+     14.25,
+     14.5,
+     "LIFE",
+     "Break"
+    ],
+    [
+     14.5,
+     16,
+     "E105",
+     "ECE 105"
+    ],
+    [
+     16,
+     21,
+     "FREE",
+     "Free evening"
+    ],
+    [
+     21,
+     22,
+     "SLEEP",
+     "Bed 9:00p"
+    ]
+   ],
+   "Sun": [
+    [
+     4,
+     7,
+     "SLEEP",
+     "Sleep"
+    ],
+    [
+     7,
+     7.5,
+     "LIFE",
+     "Wake · eat"
+    ],
+    [
+     7.5,
+     8.5,
+     "REV",
+     "Weekly review + plan"
+    ],
+    [
+     8.5,
+     10.5,
+     "PHY",
+     "PHY timed practice exam"
+    ],
+    [
+     10.5,
+     11,
+     "LIFE",
+     "Break"
+    ],
+    [
+     11,
+     12.5,
+     "CATCH",
+     "Catch-up: weakest class"
+    ],
+    [
+     12.5,
+     13.5,
+     "LIFE",
+     "Lunch"
+    ],
+    [
+     13.5,
+     14.25,
+     "SOS",
+     "SOS 111"
+    ],
+    [
+     14.25,
+     21,
+     "FREE",
+     "Free — recharge"
+    ],
+    [
+     21,
+     22,
+     "SLEEP",
+     "Bed 9:00p"
+    ]
+   ]
+  },
+  "C": {
+   "Mon": [
+    [
+     0,
+     6,
+     "WORK",
+     "WORK (shift from last night)"
+    ],
+    [
+     6,
+     7,
+     "LIFE",
+     "Commute · wind down"
+    ],
+    [
+     7,
+     14.5,
+     "SLEEP",
+     "SLEEP 7:00a–2:30p  (blackout, phone away)"
+    ],
+    [
+     14.5,
+     15.25,
+     "LIFE",
+     "Wake · eat"
+    ],
+    [
+     15.25,
+     17.25,
+     "PHY",
+     "PHY 121"
+    ],
+    [
+     17.25,
+     17.5,
+     "LIFE",
+     "Break"
+    ],
+    [
+     17.5,
+     19,
+     "MATH",
+     "MATH 225"
+    ],
+    [
+     19,
+     19.75,
+     "LIFE",
+     "Dinner"
+    ],
+    [
+     19.75,
+     21,
+     "COM",
+     "COM 259"
+    ],
+    [
+     21,
+     22,
+     "LIFE",
+     "Get ready · commute"
+    ],
+    [
+     22,
+     24,
+     "WORK",
+     "WORK 10p–6a"
+    ]
+   ],
+   "Tue": [
+    [
+     0,
+     6,
+     "WORK",
+     "WORK (shift from last night)"
+    ],
+    [
+     6,
+     7,
+     "LIFE",
+     "Commute · wind down"
+    ],
+    [
+     7,
+     14.5,
+     "SLEEP",
+     "SLEEP 7:00a–2:30p  (blackout, phone away)"
+    ],
+    [
+     14.5,
+     15.25,
+     "LIFE",
+     "Wake · eat"
+    ],
+    [
+     15.25,
+     17.25,
+     "MATH",
+     "MATH 225"
+    ],
+    [
+     17.25,
+     17.5,
+     "LIFE",
+     "Break"
+    ],
+    [
+     17.5,
+     19,
+     "PHY",
+     "PHY 121"
+    ],
+    [
+     19,
+     19.75,
+     "LIFE",
+     "Dinner"
+    ],
+    [
+     19.75,
+     21,
+     "SOS",
+     "SOS 111"
+    ],
+    [
+     21,
+     22,
+     "LIFE",
+     "Get ready · commute"
+    ],
+    [
+     22,
+     24,
+     "WORK",
+     "WORK 10p–6a"
+    ]
+   ],
+   "Wed": [
+    [
+     0,
+     6,
+     "WORK",
+     "WORK (shift from last night)"
+    ],
+    [
+     6,
+     7,
+     "LIFE",
+     "Commute · wind down"
+    ],
+    [
+     7,
+     14.5,
+     "SLEEP",
+     "SLEEP 7:00a–2:30p  (blackout, phone away)"
+    ],
+    [
+     14.5,
+     15.25,
+     "LIFE",
+     "Wake · eat"
+    ],
+    [
+     15.25,
+     17.25,
+     "PHY",
+     "PHY 121"
+    ],
+    [
+     17.25,
+     17.5,
+     "LIFE",
+     "Break"
+    ],
+    [
+     17.5,
+     19,
+     "E216",
+     "ECE 216 AA"
+    ],
+    [
+     19,
+     19.75,
+     "LIFE",
+     "Dinner"
+    ],
+    [
+     19.75,
+     21,
+     "E105",
+     "ECE 105"
+    ],
+    [
+     21,
+     22,
+     "LIFE",
+     "Get ready · commute"
+    ],
+    [
+     22,
+     24,
+     "WORK",
+     "WORK 10p–6a"
+    ]
+   ],
+   "Thu": [
+    [
+     0,
+     6,
+     "WORK",
+     "WORK (shift from last night)"
+    ],
+    [
+     6,
+     7,
+     "LIFE",
+     "Commute · wind down"
+    ],
+    [
+     7,
+     14.5,
+     "SLEEP",
+     "SLEEP 7:00a–2:30p  (blackout, phone away)"
+    ],
+    [
+     14.5,
+     15.25,
+     "LIFE",
+     "Wake · eat"
+    ],
+    [
+     15.25,
+     17.25,
+     "PHY",
+     "PHY 121"
+    ],
+    [
+     17.25,
+     17.5,
+     "LIFE",
+     "Break"
+    ],
+    [
+     17.5,
+     19,
+     "MATH",
+     "MATH 225"
+    ],
+    [
+     19,
+     19.75,
+     "LIFE",
+     "Dinner"
+    ],
+    [
+     19.75,
+     21,
+     "E105",
+     "ECE 105"
+    ],
+    [
+     21,
+     22,
+     "LIFE",
+     "Get ready · commute"
+    ],
+    [
+     22,
+     24,
+     "WORK",
+     "WORK 10p–6a"
+    ]
+   ],
+   "Fri": [
+    [
+     0,
+     6,
+     "WORK",
+     "WORK (last shift of week)"
+    ],
+    [
+     6,
+     7,
+     "LIFE",
+     "Commute · wind down"
+    ],
+    [
+     7,
+     13,
+     "SLEEP",
+     "Short sleep 7a–1p (so you can sleep tonight)"
+    ],
+    [
+     13,
+     14,
+     "LIFE",
+     "Wake · eat"
+    ],
+    [
+     14,
+     16,
+     "E216",
+     "ECE 216 AA"
+    ],
+    [
+     16,
+     16.25,
+     "LIFE",
+     "Break"
+    ],
+    [
+     16.25,
+     17.75,
+     "CATCH",
+     "Catch-up: weakest class"
+    ],
+    [
+     17.75,
+     24,
+     "FREE",
+     "Free night — earned it"
+    ]
+   ],
+   "Sat": [
+    [
+     0,
+     2,
+     "FREE",
+     "Free"
+    ],
+    [
+     2,
+     10,
+     "SLEEP",
+     "Sleep 2a–10a"
+    ],
+    [
+     10,
+     10.5,
+     "LIFE",
+     "Wake · eat"
+    ],
+    [
+     10.5,
+     12.5,
+     "PHY",
+     "PHY 121 · worksheet set"
+    ],
+    [
+     12.5,
+     13.5,
+     "LIFE",
+     "Lunch"
+    ],
+    [
+     13.5,
+     15.5,
+     "MATH",
+     "MATH 225"
+    ],
+    [
+     15.5,
+     15.75,
+     "LIFE",
+     "Break"
+    ],
+    [
+     15.75,
+     17.25,
+     "E216",
+     "ECE 216 AA"
+    ],
+    [
+     17.25,
+     24,
+     "FREE",
+     "Free"
+    ]
+   ],
+   "Sun": [
+    [
+     0,
+     2,
+     "FREE",
+     "Free"
+    ],
+    [
+     2,
+     10,
+     "SLEEP",
+     "Sleep 2a–10a"
+    ],
+    [
+     10,
+     10.5,
+     "LIFE",
+     "Wake · eat"
+    ],
+    [
+     10.5,
+     11.5,
+     "REV",
+     "Weekly review + plan"
+    ],
+    [
+     11.5,
+     13.5,
+     "PHY",
+     "PHY timed practice exam"
+    ],
+    [
+     13.5,
+     14.5,
+     "LIFE",
+     "Lunch"
+    ],
+    [
+     14.5,
+     15,
+     "COM",
+     "COM 259"
+    ],
+    [
+     15,
+     15.5,
+     "SOS",
+     "SOS 111"
+    ],
+    [
+     15.5,
+     19.5,
+     "SLEEP",
+     "Pre-shift nap 3:30–7:30p"
+    ],
+    [
+     19.5,
+     22,
+     "LIFE",
+     "Eat · light reading · commute"
+    ],
+    [
+     22,
+     24,
+     "WORK",
+     "WORK 10p–6a"
+    ]
+   ]
+  }
+ },
+ "phases": [
+  {
+   "start": "2026-11-29",
+   "end": "2026-12-06",
+   "schedule": "A",
+   "name": "Schedule A · no work"
+  },
+  {
+   "start": "2026-12-07",
+   "end": "2026-12-20",
+   "schedule": "B",
+   "name": "Schedule B · morning shift"
+  },
+  {
+   "start": "2026-12-21",
+   "end": "2027-01-03",
+   "schedule": "A",
+   "name": "Schedule A · holiday break"
+  },
+  {
+   "start": "2027-01-04",
+   "end": "2027-03-06",
+   "schedule": "C",
+   "name": "Schedule C · overnights"
+  }
+ ],
+ "class_end": {
+  "E105": "2027-01-23",
+  "E216": "2027-02-20",
+  "COM": "2027-02-20",
+  "MAT": "2027-02-27",
+  "SOS": "2027-03-06"
+ },
+ "phy_start": "2027-01-19",
+ "phy_roadmap": [
+  [
+   "2026-11-29",
+   "Units, vectors, 1-D motion"
+  ],
+  [
+   "2026-12-07",
+   "2-D motion and projectiles"
+  ],
+  [
+   "2026-12-14",
+   "Newton's laws + free-body diagrams"
+  ],
+  [
+   "2026-12-21",
+   "Friction, inclines, circular motion"
+  ],
+  [
+   "2026-12-28",
+   "Work, energy, conservation of energy"
+  ],
+  [
+   "2027-01-04",
+   "Momentum, impulse, collisions"
+  ],
+  [
+   "2027-01-11",
+   "Rotation intro + full timed practice exam"
+  ]
+ ],
+ "due": {
+  "2026-12-02": [
+   {
+    "cls": "E105",
+    "text": "Syllabus Acknowledgement",
+    "big": false
+   },
+   {
+    "cls": "E105",
+    "text": "Wk 1 L1 Practice: MATLAB PDF",
+    "big": false
+   },
+   {
+    "cls": "E105",
+    "text": "Wk 1 L1: MATLAB Script",
+    "big": false
+   },
+   {
+    "cls": "E216",
+    "text": "Syllabus Acknowledgement",
+    "big": false
+   },
+   {
+    "cls": "E216",
+    "text": "L1 Part A Quiz",
+    "big": false
+   },
+   {
+    "cls": "E216",
+    "text": "L1 Part A Assignment 1",
+    "big": false
+   },
+   {
+    "cls": "E216",
+    "text": "L1 Part A Assignment 2",
+    "big": false
+   },
+   {
+    "cls": "SOS",
+    "text": "L1 Getting Started Quiz",
+    "big": false
+   },
+   {
+    "cls": "COM",
+    "text": "L1 Getting Started Quiz",
+    "big": false
+   }
+  ],
+  "2026-12-05": [
+   {
+    "cls": "MAT",
+    "text": "L2 §1.2.5–1.2.7 Reading",
+    "big": false
+   },
+   {
+    "cls": "MAT",
+    "text": "L2 §1.2.5–1.2.7 Homework",
+    "big": false
+   },
+   {
+    "cls": "MAT",
+    "text": "L2 §2.1.1–2.1.6 Reading",
+    "big": false
+   },
+   {
+    "cls": "MAT",
+    "text": "L2 §2.1.1–2.1.6 Homework",
+    "big": false
+   },
+   {
+    "cls": "MAT",
+    "text": "L2 Quiz",
+    "big": false
+   },
+   {
+    "cls": "E105",
+    "text": "Wk 1 L2 Practice: Prep 1",
+    "big": false
+   },
+   {
+    "cls": "E105",
+    "text": "Wk 1 L2 Practice: Prep 2",
+    "big": false
+   },
+   {
+    "cls": "E105",
+    "text": "Wk 1 L2: Variable Assignments",
+    "big": false
+   },
+   {
+    "cls": "E216",
+    "text": "L1 Part B Assignment 1",
+    "big": false
+   },
+   {
+    "cls": "E216",
+    "text": "L1 Part B Assignment 2",
+    "big": false
+   },
+   {
+    "cls": "SOS",
+    "text": "L1 Article Summary",
+    "big": false
+   },
+   {
+    "cls": "COM",
+    "text": "L1 Blog Post: Communication Barriers",
+    "big": false
+   }
+  ],
+  "2026-12-09": [
+   {
+    "cls": "E105",
+    "text": "Wk 2 L1 Practice: Prep 1",
+    "big": false
+   },
+   {
+    "cls": "E105",
+    "text": "Wk 2 L1 Practice: Prep 2",
+    "big": false
+   },
+   {
+    "cls": "E105",
+    "text": "Wk 2 L1: Array Operators",
+    "big": false
+   },
+   {
+    "cls": "E216",
+    "text": "L2 Part A Assignment",
+    "big": false
+   }
+  ],
+  "2026-12-12": [
+   {
+    "cls": "MAT",
+    "text": "L3 §2.1.7–2.1.8 Reading",
+    "big": false
+   },
+   {
+    "cls": "MAT",
+    "text": "L3 §2.1.7–2.1.8 Homework",
+    "big": false
+   },
+   {
+    "cls": "MAT",
+    "text": "L3 §3.1.1–3.1.2 Reading",
+    "big": false
+   },
+   {
+    "cls": "MAT",
+    "text": "L3 §3.1.1–3.1.2 Homework",
+    "big": false
+   },
+   {
+    "cls": "MAT",
+    "text": "L3 Quiz",
+    "big": false
+   },
+   {
+    "cls": "E105",
+    "text": "Wk 2 L2 Practice: Prep 1",
+    "big": false
+   },
+   {
+    "cls": "E105",
+    "text": "Wk 2 L2 Practice: Prep 2",
+    "big": false
+   },
+   {
+    "cls": "E105",
+    "text": "Wk 2 L2: Presenting Results",
+    "big": false
+   },
+   {
+    "cls": "E216",
+    "text": "L2 Part B Assignment",
+    "big": false
+   },
+   {
+    "cls": "SOS",
+    "text": "L2 Student Introduction Activity",
+    "big": false
+   },
+   {
+    "cls": "SOS",
+    "text": "L2 Short Answer",
+    "big": false
+   },
+   {
+    "cls": "COM",
+    "text": "L2 Quiz",
+    "big": false
+   }
+  ],
+  "2026-12-16": [
+   {
+    "cls": "E105",
+    "text": "Wk 3 L1 Practice: Prep 1",
+    "big": false
+   },
+   {
+    "cls": "E105",
+    "text": "Wk 3 L1 Practice: Prep 2",
+    "big": false
+   },
+   {
+    "cls": "E105",
+    "text": "Wk 3 L1: Array Functions Part 1",
+    "big": false
+   },
+   {
+    "cls": "E105",
+    "text": "Wk 3 L1: Array Functions Part 2",
+    "big": false
+   },
+   {
+    "cls": "E216",
+    "text": "L3 Part A Assignment",
+    "big": false
+   }
+  ],
+  "2026-12-19": [
+   {
+    "cls": "MAT",
+    "text": "L4 §4.1–4.5 Reading",
+    "big": false
+   },
+   {
+    "cls": "MAT",
+    "text": "L4 §4.1–4.5 Homework",
+    "big": false
+   },
+   {
+    "cls": "MAT",
+    "text": "L4 §9.1 Reading",
+    "big": false
+   },
+   {
+    "cls": "MAT",
+    "text": "L4 §9.1 Homework",
+    "big": false
+   },
+   {
+    "cls": "MAT",
+    "text": "L4 §4.10.1/9.2 Reading",
+    "big": false
+   },
+   {
+    "cls": "MAT",
+    "text": "L4 §4.10.1/9.2 Homework",
+    "big": false
+   },
+   {
+    "cls": "MAT",
+    "text": "L4 Quiz",
+    "big": false
+   },
+   {
+    "cls": "E105",
+    "text": "Wk 3 L2 Practice: Prep 1",
+    "big": false
+   },
+   {
+    "cls": "E105",
+    "text": "Wk 3 L2 Practice: Prep 2",
+    "big": false
+   },
+   {
+    "cls": "E105",
+    "text": "Wk 3 L2: Plots Part 1",
+    "big": false
+   },
+   {
+    "cls": "E105",
+    "text": "Wk 3 L2: Plots Part 2",
+    "big": false
+   },
+   {
+    "cls": "E216",
+    "text": "L3 Part B Assignment",
+    "big": false
+   },
+   {
+    "cls": "SOS",
+    "text": "L3 Quiz",
+    "big": false
+   },
+   {
+    "cls": "SOS",
+    "text": "L3 Current Topics Summary",
+    "big": false
+   },
+   {
+    "cls": "COM",
+    "text": "L3 Short Answer Assignment",
+    "big": false
+   },
+   {
+    "cls": "COM",
+    "text": "L3 Blog Post: Listening Skills",
+    "big": false
+   }
+  ],
+  "2026-12-23": [
+   {
+    "cls": "E105",
+    "text": "Wk 4 L1 Practice: Prep 1",
+    "big": false
+   },
+   {
+    "cls": "E105",
+    "text": "Wk 4 L1 Practice: Prep 2",
+    "big": false
+   },
+   {
+    "cls": "E105",
+    "text": "Wk 4 L1: More Plots",
+    "big": false
+   },
+   {
+    "cls": "E216",
+    "text": "L4 Part A Assignment",
+    "big": false
+   }
+  ],
+  "2026-12-26": [
+   {
+    "cls": "MAT",
+    "text": "L5 §4.10.2/9.3 Reading",
+    "big": false
+   },
+   {
+    "cls": "MAT",
+    "text": "L5 §4.10.2/9.3 Homework",
+    "big": false
+   },
+   {
+    "cls": "MAT",
+    "text": "L5 §4.10.5 Reading",
+    "big": false
+   },
+   {
+    "cls": "MAT",
+    "text": "L5 §4.10.5 Homework",
+    "big": false
+   },
+   {
+    "cls": "MAT",
+    "text": "L5 Quiz",
+    "big": false
+   },
+   {
+    "cls": "E105",
+    "text": "Wk 4 L2 Practice: Prep 1",
+    "big": false
+   },
+   {
+    "cls": "E105",
+    "text": "Wk 4 L2 Practice: Prep 2",
+    "big": false
+   },
+   {
+    "cls": "E105",
+    "text": "Wk 4 L2: Data Files",
+    "big": false
+   },
+   {
+    "cls": "E105",
+    "text": "Wk 4 L2: Chart",
+    "big": false
+   },
+   {
+    "cls": "E216",
+    "text": "L4 Part B Thread and Fastener",
+    "big": false
+   },
+   {
+    "cls": "E216",
+    "text": "L4 Part B Assignment",
+    "big": false
+   },
+   {
+    "cls": "SOS",
+    "text": "L4 Water Footprint Activity A & B",
+    "big": false
+   },
+   {
+    "cls": "SOS",
+    "text": "L4 Water Footprint Activity C",
+    "big": false
+   },
+   {
+    "cls": "COM",
+    "text": "L4 Quiz",
+    "big": false
+   },
+   {
+    "cls": "COM",
+    "text": "L4 Blog Post: Communication Skills",
+    "big": false
+   }
+  ],
+  "2026-12-30": [
+   {
+    "cls": "E105",
+    "text": "Wk 5 L1 Practice: Prep 1",
+    "big": false
+   },
+   {
+    "cls": "E105",
+    "text": "Wk 5 L1 Practice: Prep 2",
+    "big": false
+   },
+   {
+    "cls": "E105",
+    "text": "Wk 5 L1: Linear Algebra",
+    "big": false
+   },
+   {
+    "cls": "E216",
+    "text": "L5 Part A Assignment",
+    "big": false
+   },
+   {
+    "cls": "E216",
+    "text": "CSWA Practice Exercise 1",
+    "big": false
+   }
+  ],
+  "2027-01-02": [
+   {
+    "cls": "MAT",
+    "text": "Practice Midterm Exam",
+    "big": false
+   },
+   {
+    "cls": "E105",
+    "text": "Wk 5 L2 Practice: Prep 1",
+    "big": false
+   },
+   {
+    "cls": "E105",
+    "text": "Wk 5 L2 Practice: Prep 2",
+    "big": false
+   },
+   {
+    "cls": "E105",
+    "text": "Wk 5 L2 Practice: Prep 3",
+    "big": false
+   },
+   {
+    "cls": "E105",
+    "text": "Wk 5 L2: Matrices",
+    "big": false
+   },
+   {
+    "cls": "E216",
+    "text": "L5 Part B Assignment",
+    "big": false
+   },
+   {
+    "cls": "E216",
+    "text": "CSWA Practice Exercise 2",
+    "big": false
+   },
+   {
+    "cls": "SOS",
+    "text": "L5 Quiz",
+    "big": false
+   },
+   {
+    "cls": "SOS",
+    "text": "L5 Current Topics Summary",
+    "big": false
+   },
+   {
+    "cls": "COM",
+    "text": "L5 Short Answer Assignment",
+    "big": false
+   },
+   {
+    "cls": "COM",
+    "text": "L5 Blog Post: Conflict Assessment",
+    "big": false
+   }
+  ],
+  "2027-01-06": [
+   {
+    "cls": "E105",
+    "text": "Wk 6 L1 Practice: Prep 1",
+    "big": false
+   },
+   {
+    "cls": "E105",
+    "text": "Wk 6 L1: Statistics",
+    "big": false
+   },
+   {
+    "cls": "E216",
+    "text": "L6 Part A Assignment",
+    "big": false
+   },
+   {
+    "cls": "E216",
+    "text": "CSWA Practice Exercise 3",
+    "big": false
+   }
+  ],
+  "2027-01-09": [
+   {
+    "cls": "MAT",
+    "text": "Midterm Exam Academic Honesty Ack.",
+    "big": false
+   },
+   {
+    "cls": "MAT",
+    "text": "MIDTERM EXAM",
+    "big": true
+   },
+   {
+    "cls": "E105",
+    "text": "Wk 6 L2 Practice: Prep 1",
+    "big": false
+   },
+   {
+    "cls": "E105",
+    "text": "Wk 6 L2: User Defined Functions",
+    "big": false
+   },
+   {
+    "cls": "E216",
+    "text": "L6 Part B Assignment",
+    "big": false
+   },
+   {
+    "cls": "E216",
+    "text": "CSWA Practice Exercise 4",
+    "big": false
+   },
+   {
+    "cls": "SOS",
+    "text": "L6 Short Answer",
+    "big": false
+   },
+   {
+    "cls": "COM",
+    "text": "Midterm Exam Policies & Procedures",
+    "big": false
+   },
+   {
+    "cls": "COM",
+    "text": "L6 MIDTERM EXAM Part 1",
+    "big": true
+   },
+   {
+    "cls": "COM",
+    "text": "L6 MIDTERM EXAM Part 2",
+    "big": true
+   }
+  ],
+  "2027-01-13": [
+   {
+    "cls": "E105",
+    "text": "Wk 7 L1 Practice: Prep 1",
+    "big": false
+   },
+   {
+    "cls": "E105",
+    "text": "Wk 7 L1: Counted Loops",
+    "big": false
+   },
+   {
+    "cls": "E216",
+    "text": "L7 Part A Assignment",
+    "big": false
+   }
+  ],
+  "2027-01-16": [
+   {
+    "cls": "MAT",
+    "text": "L6 §4.7/4.11 Reading",
+    "big": false
+   },
+   {
+    "cls": "MAT",
+    "text": "L6 §4.7/4.11 Homework",
+    "big": false
+   },
+   {
+    "cls": "MAT",
+    "text": "L6 §4.9 Reading",
+    "big": false
+   },
+   {
+    "cls": "MAT",
+    "text": "L6 §4.9 Homework",
+    "big": false
+   },
+   {
+    "cls": "MAT",
+    "text": "L6 Quiz",
+    "big": false
+   },
+   {
+    "cls": "E105",
+    "text": "Wk 7 L2 Practice: Prep 1",
+    "big": false
+   },
+   {
+    "cls": "E105",
+    "text": "Wk 7 L2 Practice: Prep 2",
+    "big": false
+   },
+   {
+    "cls": "E105",
+    "text": "Wk 7 L2: Conditional Programs",
+    "big": false
+   },
+   {
+    "cls": "E216",
+    "text": "L7 Part B Assignment",
+    "big": false
+   },
+   {
+    "cls": "SOS",
+    "text": "L7 Midterm Exam Policies & Procedures",
+    "big": false
+   },
+   {
+    "cls": "SOS",
+    "text": "L7 Midterm Exam Part 1",
+    "big": true
+   },
+   {
+    "cls": "SOS",
+    "text": "L7 Midterm Exam Part 2: PowerPoint / Oral Speech",
+    "big": true
+   },
+   {
+    "cls": "COM",
+    "text": "L7 Case Study",
+    "big": true
+   },
+   {
+    "cls": "COM",
+    "text": "L7 Blog Post: Interviews",
+    "big": false
+   }
+  ],
+  "2027-01-20": [
+   {
+    "cls": "E105",
+    "text": "Wk 8 L1 Practice: Prep 1",
+    "big": false
+   },
+   {
+    "cls": "E105",
+    "text": "Wk 8 L1: Conditional Loops (last ECE 105 item)",
+    "big": false
+   },
+   {
+    "cls": "E216",
+    "text": "L8 Part A Assignment",
+    "big": false
+   }
+  ],
+  "2027-01-23": [
+   {
+    "cls": "MAT",
+    "text": "L7 §5.1–5.4 Reading",
+    "big": false
+   },
+   {
+    "cls": "MAT",
+    "text": "L7 §5.1–5.4 Homework",
+    "big": false
+   },
+   {
+    "cls": "MAT",
+    "text": "L7 Quiz",
+    "big": false
+   },
+   {
+    "cls": "E216",
+    "text": "L8 Part B Assignment",
+    "big": false
+   },
+   {
+    "cls": "E216",
+    "text": "CSWA Practice Exercise 5",
+    "big": false
+   },
+   {
+    "cls": "E216",
+    "text": "CSWA Practice Exercise 6",
+    "big": false
+   },
+   {
+    "cls": "SOS",
+    "text": "L8 Quiz",
+    "big": false
+   },
+   {
+    "cls": "SOS",
+    "text": "L8 Current Topics Summary",
+    "big": false
+   },
+   {
+    "cls": "COM",
+    "text": "L8 Blog Post: Work Relationships",
+    "big": false
+   },
+   {
+    "cls": "COM",
+    "text": "L8 Short Answer Assignment",
+    "big": false
+   }
+  ],
+  "2027-01-27": [
+   {
+    "cls": "E216",
+    "text": "Engineering Project: Steps 1 and 2",
+    "big": true
+   }
+  ],
+  "2027-01-30": [
+   {
+    "cls": "MAT",
+    "text": "L8 §5.5–5.6 Reading",
+    "big": false
+   },
+   {
+    "cls": "MAT",
+    "text": "L8 §5.5–5.6 Homework",
+    "big": false
+   },
+   {
+    "cls": "MAT",
+    "text": "L8 §5.7 Reading",
+    "big": false
+   },
+   {
+    "cls": "MAT",
+    "text": "L8 §5.7 Homework",
+    "big": false
+   },
+   {
+    "cls": "MAT",
+    "text": "L8 §5.8 Reading",
+    "big": false
+   },
+   {
+    "cls": "MAT",
+    "text": "L8 §5.8 Homework",
+    "big": false
+   },
+   {
+    "cls": "MAT",
+    "text": "L8 Quiz",
+    "big": false
+   },
+   {
+    "cls": "E216",
+    "text": "L9 Part B Assignment",
+    "big": false
+   },
+   {
+    "cls": "SOS",
+    "text": "L9 Short Answer",
+    "big": false
+   },
+   {
+    "cls": "COM",
+    "text": "L9 Short Answer Assignment",
+    "big": false
+   }
+  ],
+  "2027-02-03": [
+   {
+    "cls": "E216",
+    "text": "Engineering Project: Steps 2 and 3",
+    "big": true
+   }
+  ],
+  "2027-02-06": [
+   {
+    "cls": "MAT",
+    "text": "L9 §7.1 Reading",
+    "big": false
+   },
+   {
+    "cls": "MAT",
+    "text": "L9 §7.1 Homework",
+    "big": false
+   },
+   {
+    "cls": "MAT",
+    "text": "L9 §7.2.1–7.2.2 Reading",
+    "big": false
+   },
+   {
+    "cls": "MAT",
+    "text": "L9 §7.2.1–7.2.2 Homework",
+    "big": false
+   },
+   {
+    "cls": "MAT",
+    "text": "L9 Quiz",
+    "big": false
+   },
+   {
+    "cls": "E216",
+    "text": "L10 Part B Assignment",
+    "big": false
+   },
+   {
+    "cls": "E216",
+    "text": "CSWA Practice Exercise 7",
+    "big": false
+   },
+   {
+    "cls": "E216",
+    "text": "CSWA Practice Exercise 8",
+    "big": false
+   },
+   {
+    "cls": "SOS",
+    "text": "L10 Quiz",
+    "big": false
+   },
+   {
+    "cls": "SOS",
+    "text": "L10 Current Topics Summary",
+    "big": false
+   },
+   {
+    "cls": "COM",
+    "text": "L10 Blog Post: Presentation Preparation",
+    "big": false
+   },
+   {
+    "cls": "COM",
+    "text": "L10 Essay and Outline",
+    "big": true
+   }
+  ],
+  "2027-02-10": [
+   {
+    "cls": "E216",
+    "text": "Engineering Project: Step 4",
+    "big": true
+   }
+  ],
+  "2027-02-13": [
+   {
+    "cls": "MAT",
+    "text": "L10 §9.4 Reading",
+    "big": false
+   },
+   {
+    "cls": "MAT",
+    "text": "L10 §9.4 Homework",
+    "big": false
+   },
+   {
+    "cls": "MAT",
+    "text": "L10 §9.6–9.9 Reading",
+    "big": false
+   },
+   {
+    "cls": "MAT",
+    "text": "L10 §9.6–9.9 Homework",
+    "big": false
+   },
+   {
+    "cls": "MAT",
+    "text": "L10 Quiz",
+    "big": false
+   },
+   {
+    "cls": "E216",
+    "text": "FINAL EXAM: SolidWorks",
+    "big": true
+   },
+   {
+    "cls": "SOS",
+    "text": "L11 Short Answer",
+    "big": false
+   },
+   {
+    "cls": "COM",
+    "text": "L11 Blog Post: Elements of Delivery",
+    "big": false
+   },
+   {
+    "cls": "COM",
+    "text": "L11 Oral Recording",
+    "big": true
+   }
+  ],
+  "2027-02-17": [
+   {
+    "cls": "E216",
+    "text": "Engineering Project: FINAL REPORT",
+    "big": true
+   }
+  ],
+  "2027-02-20": [
+   {
+    "cls": "MAT",
+    "text": "Practice Final Exam",
+    "big": false
+   },
+   {
+    "cls": "E216",
+    "text": "FINAL EXAM: Engineering Principles",
+    "big": true
+   },
+   {
+    "cls": "SOS",
+    "text": "L12 Ecological Footprint Activity",
+    "big": false
+   },
+   {
+    "cls": "SOS",
+    "text": "L12 Screenshot of Summary of Results",
+    "big": false
+   },
+   {
+    "cls": "COM",
+    "text": "Final Exam Policies & Procedures",
+    "big": false
+   },
+   {
+    "cls": "COM",
+    "text": "FINAL EXAM Part 1",
+    "big": true
+   },
+   {
+    "cls": "COM",
+    "text": "FINAL EXAM Part 2",
+    "big": true
+   }
+  ],
+  "2027-02-27": [
+   {
+    "cls": "MAT",
+    "text": "Final Exam Academic Honesty Ack.",
+    "big": false
+   },
+   {
+    "cls": "MAT",
+    "text": "FINAL EXAM",
+    "big": true
+   },
+   {
+    "cls": "SOS",
+    "text": "L13 Quiz",
+    "big": false
+   },
+   {
+    "cls": "SOS",
+    "text": "L13 Current Topics Summary",
+    "big": false
+   }
+  ],
+  "2027-03-06": [
+   {
+    "cls": "SOS",
+    "text": "L14 Final Exam Policies & Procedures",
+    "big": false
+   },
+   {
+    "cls": "SOS",
+    "text": "L14 FINAL EXAM Part 1",
+    "big": true
+   },
+   {
+    "cls": "SOS",
+    "text": "L14 FINAL EXAM Part 2: PPT / Oral Speech",
+    "big": true
+   }
+  ]
+ },
+ "aplus": [
+  {
+   "date": "2026-12-02",
+   "start": "20:00",
+   "end": "20:45",
+   "task": "Exam A: performance-based questions A1–A5, then check the answers"
+  },
+  {
+   "date": "2026-12-03",
+   "start": "20:00",
+   "end": "20:45",
+   "task": "Exam A: A6–A26 (no notes). Mark any you guessed on"
+  },
+  {
+   "date": "2026-12-04",
+   "start": "20:00",
+   "end": "20:45",
+   "task": "Exam A: A27–A47"
+  },
+  {
+   "date": "2026-12-05",
+   "start": "15:30",
+   "end": "16:15",
+   "task": "Exam A: A48–A68"
+  },
+  {
+   "date": "2026-12-06",
+   "start": "15:00",
+   "end": "15:45",
+   "task": "Exam A: A69–A90"
+  },
+  {
+   "date": "2026-12-07",
+   "start": "10:00",
+   "end": "10:30",
+   "task": "Score Exam A. Read the detailed answer for every miss AND every guess. Write down your 3 weakest topics"
+  },
+  {
+   "date": "2026-12-08",
+   "start": "10:00",
+   "end": "10:30",
+   "task": "Professor Messer videos on weak topic #1"
+  },
+  {
+   "date": "2026-12-09",
+   "start": "10:00",
+   "end": "10:30",
+   "task": "Professor Messer videos on weak topic #2"
+  },
+  {
+   "date": "2026-12-10",
+   "start": "10:00",
+   "end": "10:30",
+   "task": "Redo every Exam A question you missed, cold"
+  },
+  {
+   "date": "2026-12-11",
+   "start": "10:00",
+   "end": "10:30",
+   "task": "Professor Messer videos on weak topic #3"
+  },
+  {
+   "date": "2026-12-12",
+   "start": "16:15",
+   "end": "17:00",
+   "task": "Flashcards / anything from Exam A still shaky"
+  },
+  {
+   "date": "2026-12-14",
+   "start": "10:00",
+   "end": "10:30",
+   "task": "Exam B: performance-based questions B1–B5, then check the answers"
+  },
+  {
+   "date": "2026-12-15",
+   "start": "10:00",
+   "end": "10:30",
+   "task": "Exam B: B6–B26 (no notes). ALSO: book your real 1202 exam for ~Jan 2–3 today"
+  },
+  {
+   "date": "2026-12-16",
+   "start": "10:00",
+   "end": "10:30",
+   "task": "Exam B: B27–B47"
+  },
+  {
+   "date": "2026-12-17",
+   "start": "10:00",
+   "end": "10:30",
+   "task": "Exam B: B48–B68"
+  },
+  {
+   "date": "2026-12-18",
+   "start": "10:00",
+   "end": "10:30",
+   "task": "Exam B: B69–B90"
+  },
+  {
+   "date": "2026-12-19",
+   "start": "16:15",
+   "end": "17:00",
+   "task": "Score Exam B. Read the detailed answer for every miss AND every guess. Write down your 3 weakest topics"
+  },
+  {
+   "date": "2026-12-20",
+   "start": "14:30",
+   "end": "15:15",
+   "task": "Professor Messer videos on weak topic #1"
+  },
+  {
+   "date": "2026-12-21",
+   "start": "20:00",
+   "end": "20:45",
+   "task": "Professor Messer videos on weak topic #2"
+  },
+  {
+   "date": "2026-12-22",
+   "start": "20:00",
+   "end": "20:45",
+   "task": "Redo every Exam B question you missed, cold"
+  },
+  {
+   "date": "2026-12-23",
+   "start": "20:00",
+   "end": "20:45",
+   "task": "Professor Messer videos on weak topic #3"
+  },
+  {
+   "date": "2026-12-24",
+   "start": "20:00",
+   "end": "20:45",
+   "task": "Light: redo Exam B misses"
+  },
+  {
+   "date": "2026-12-26",
+   "start": "15:30",
+   "end": "17:00",
+   "task": "Exam C: FULL TIMED RUN C1–C90, 90 minutes, exam conditions"
+  },
+  {
+   "date": "2026-12-27",
+   "start": "15:00",
+   "end": "15:45",
+   "task": "Score Exam C. Read the detailed answer for every miss and guess"
+  },
+  {
+   "date": "2026-12-28",
+   "start": "20:00",
+   "end": "20:45",
+   "task": "Professor Messer videos on whatever Exam C exposed"
+  },
+  {
+   "date": "2026-12-29",
+   "start": "20:00",
+   "end": "20:45",
+   "task": "Redo every Exam C miss, cold"
+  },
+  {
+   "date": "2026-12-30",
+   "start": "20:00",
+   "end": "20:45",
+   "task": "Redo ALL misses from A, B and C"
+  },
+  {
+   "date": "2026-12-31",
+   "start": "20:00",
+   "end": "20:45",
+   "task": "Light review — skim your weak-topic notes"
+  },
+  {
+   "date": "2027-01-02",
+   "start": "15:30",
+   "end": "16:15",
+   "task": "EXAM DAY (if you booked it). Eat, sleep, you've got this"
+  }
+ ],
+ "settings": {
+  "block_ping_minutes_before": 5,
+  "brief_minutes_before": 15,
+  "due_tomorrow_time": "18:00"
+ }
+}
