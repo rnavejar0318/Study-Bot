@@ -266,6 +266,7 @@ def main():
     ap.add_argument("--test", action="store_true")
     ap.add_argument("--dry-run", metavar="YYYY-MM-DD")
     ap.add_argument("--print-crons", action="store_true")
+    ap.add_argument("--tick", action="store_true", help="called every 5 min by an outside timer")
     a = ap.parse_args()
 
     if a.print_crons:
@@ -279,6 +280,14 @@ def main():
             print(f"===== {fmt(m)} =====\n{msg}\n")
         return
     now = dt.datetime.now(TZ)
+    if a.tick:
+        # Outside timer fires every 5 minutes; this run owns the 5-minute window it started in.
+        slot = (now.hour * 60 + now.minute) // 5 * 5
+        msgs = [msg for m, msg in events_for(now.date()) if m == slot]
+        for msg in msgs:
+            send(msg)
+        print(f"{now:%Y-%m-%d %H:%M} window {fmt(slot)}: sent {len(msgs)} message(s)")
+        return
     if a.test or not a.slot:
         send("✅ **Study bot is connected.** Here's what today's briefing looks like:")
         send(briefing(now.date()))
