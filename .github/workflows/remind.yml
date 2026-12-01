@@ -1,4 +1,4 @@
-name: Study reminders
+name: Study reminders v2
 
 on:
   workflow_dispatch:        # "Run workflow" button = send a test message now
